@@ -5,7 +5,7 @@ RESTORE is an automated program repair tool in and for Java.
 The corresponding self-contained binary is also available as a [Jar file](https://github.com/restore2018/restore/blob/master/jaid-all.jar).
 
 ## Documentation
-The user manual explains how to use RESTORE for fixing and how to read the relevant output from a fixing session. The developer manual describes how to use the IntelliJ IDEA IDE for running/debugging RESTORE.
+The [user manual](https://github.com/restore2018/restore/wiki/UserManual) explains how to use RESTORE for fixing and how to read the relevant output from a fixing session. The [developer manual](https://github.com/restore2018/restore/wiki/DeveloperManual) describes how to use the IntelliJ IDEA IDE for running/debugging RESTORE.
 
 ## Replication package for experiments using Defects4J faults (RESTORE)
 ### Experiment scripts
