@@ -19,5 +19,5 @@ The project assumes that a Java SDK, named `JAID_JDK`, of version 1.8 or later h
 Refer to IntelliJ IDEA's documentation for configuring command line arguments for JAID. See the JAID [user manual](UserManual.md) for the list of supported command line arguments. 
 
 An example faulty project is provided in folder `$JAID_DIR$/example` for demonstration. To run/debug JAID on the project, you need to modify `$JAID_DIR$/example/fixja.properties` to match the local settings on your machine and refer to the figure below to add a configuration:  
-
+![config](https://github.com/restore2018/restore/blob/master/img/how-to-config.png)
 [Back to Home](Home.md)
