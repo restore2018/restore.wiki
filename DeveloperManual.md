@@ -25,4 +25,4 @@ Refer to IntelliJ IDEA's documentation for configuring command line arguments fo
 
 An example faulty project is provided in folder `$JAID_DIR$/example` for demonstration. To run/debug JAID on the project, you need to modify `$JAID_DIR$/example/fixja.properties` to match the local settings on your machine and refer to the figure below to add a configuration:  
 ![config](https://github.com/restore2018/restore/blob/master/img/how-to-config.png)
-[Back to Home](Home.md)
+[Back to Home](https://github.com/restore2018/restore/wiki)
