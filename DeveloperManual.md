@@ -8,6 +8,12 @@ The source code of JAID is hosted in a Git repository on `Bitbucket.com`. Make a
 
 * ```git clone git@bitbucket.org:maxpei/jaid.git $JAID_DIR$```
 
+Restore is implemented on JAID, you should firstly checkout the Restore version, on which we conduct the experiments.
+
+* ```git checkout fe8a25c```  
+
+Since Restore is implemented on JAID, and share the same configuration with JAID, we use them interchangeably in this manual.
+
 ## Open and compile the JAID project in IntelliJ IDEA
 
 To open the JAID project in the IntelliJ IDEA IDE, go to `File/Open`, navigate to `$JAID_DIR$`, select `jaid.iml`, and clike on OK.
