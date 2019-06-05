@@ -7,7 +7,7 @@ The corresponding self-contained binary is also available as a [Jar file](https:
 ## Documentation
 The [user manual](https://github.com/restore2018/restore/wiki/UserManual) explains how to use RESTORE for fixing and how to read the relevant output from a fixing session. The [developer manual](https://github.com/restore2018/restore/wiki/DeveloperManual) describes how to use the IntelliJ IDEA IDE for running/debugging RESTORE.
 
-## Replication package for experiments using Defects4J faults (RESTORE)
+## Replication package for experiments using Defects4J faults
 ### Experiment scripts
 For someone not familiar with RESTORE and/or the Defects4J benchmark, it could take quite some time to set up and run the experiments; scripts in [Experiment_Scripts_RESTORE.zip](https://github.com/restore2018/restore/blob/master/experiment_script_restore.zip) will get you started with this. See `README.md` in the archive for how to use the scripts.
 
