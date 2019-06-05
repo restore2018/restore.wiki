@@ -1,28 +1,22 @@
 # JAID/Restore Developer Manual 
 Since Restore is implemented on JAID, and share the same configuration with JAID, we use them interchangeably in this manual.
 
-## Clone the JAID project 
+## Clone the Restore project 
 
-The source code of JAID is hosted in a Git repository on `Bitbucket.com`. Make a clone of the project using one the following commands, where `$JAID_DIR$` is a directory on your local machine:
+The source code of Restore is hosted in a Git repository on `github.com`. Make a clone of the project using the following command, where `$JAID_DIR$` is a directory on your local machine:
 
-* ```git clone https://maxpei@bitbucket.org/maxpei/jaid.git $JAID_DIR$```
+```git clone https://github.com/restore2018/restore.git $JAID_DIR$```
 
-* ```git clone git@bitbucket.org:maxpei/jaid.git $JAID_DIR$```
+## Open and compile the Restore project in IntelliJ IDEA
 
-Restore is implemented on JAID, you should firstly checkout the Restore version, on which we conduct the experiments.
+To open the Restore project in the IntelliJ IDEA IDE, go to `File/Open`, navigate to `$JAID_DIR$`, select `jaid.iml`, and click on OK.
 
-* ```git checkout fe8a25c```  
+The project assumes that a Java SDK, named `JAID_JDK`, of version 1.8 or later has been configured in the IDE. You could add this SDK at `File/Project Structures/Project Settings/Project/Project SDK`. Once the SDK has been properly configured, you should be able to compile Restore with no problem.
 
-## Open and compile the JAID project in IntelliJ IDEA
+## Run/Debug Restore within IntelliJ IDEA
 
-To open the JAID project in the IntelliJ IDEA IDE, go to `File/Open`, navigate to `$JAID_DIR$`, select `jaid.iml`, and clike on OK.
+Refer to IntelliJ IDEA's documentation for configuring command line arguments for Restore. See the JAID [user manual](https://github.com/restore2018/restore/wiki/UserManual) for the list of supported command line arguments. 
 
-The project assumes that a Java SDK, named `JAID_JDK`, of version 1.8 or later has been configured in the IDE. You could add this SDK at `File/Project Structures/Project Settings/Project/Project SDK`. Once the SDK has been properly configered, you should be able to compile JAID with no problem.
-
-## Run/Debug JAID within IntelliJ IDEA
-
-Refer to IntelliJ IDEA's documentation for configuring command line arguments for JAID. See the JAID [user manual](UserManual.md) for the list of supported command line arguments. 
-
-An example faulty project is provided in folder `$JAID_DIR$/example` for demonstration. To run/debug JAID on the project, you need to modify `$JAID_DIR$/example/fixja.properties` to match the local settings on your machine and refer to the figure below to add a configuration:  
+An example faulty project is provided in folder `$JAID_DIR$/example` for demonstration. To run/debug Restore on the project, you need to modify `$JAID_DIR$/example/fixja.properties` to match the local settings on your machine and refer to the figure below to add a configuration:  
 ![config](https://github.com/restore2018/restore/blob/master/img/how-to-config.png)
 [Back to Home](https://github.com/restore2018/restore/wiki)
