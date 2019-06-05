@@ -104,4 +104,4 @@ JAID works on a pretty-printed version of the method-to-fix. Pretty-printing tak
 JAID is distributed under the terms of the [GNU General Public License](http://www.gnu.org/licenses/gpl.html). There is absolutely NO WARRANTY for JAID, its code and its documentation.  
 
 
-[Back to Home](Home.md)
+[Back to Home](https://github.com/restore2018/restore/wiki)
