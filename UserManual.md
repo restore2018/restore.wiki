@@ -1,11 +1,15 @@
-# JAID User Manual 
-
+# JAID/Restore User Manual 
+Since Restore is implemented on JAID, and share the same configuration with JAID, we use them interchangeably in this manual.
 
 ## Command Line Arguments
 
 Use the following command to launch JAID:
 
 ```$ java -ea -cp <JAID_CLASSPATH> hk.polyu.comp.jaid.fixer.Application <JAID_Arguments>```
+
+Use the following command to launch Restore:
+
+```$ java -ea -cp <JAID_CLASSPATH> hk.polyu.comp.restore.Application <JAID_Arguments>```
 
 where
 
