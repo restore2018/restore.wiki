@@ -1,4 +1,5 @@
-# JAID Developer Manual 
+# JAID/Restore Developer Manual 
+Since Restore is implemented on JAID, and share the same configuration with JAID, we use them interchangeably in this manual.
 
 ## Clone the JAID project 
 
@@ -11,8 +12,6 @@ The source code of JAID is hosted in a Git repository on `Bitbucket.com`. Make a
 Restore is implemented on JAID, you should firstly checkout the Restore version, on which we conduct the experiments.
 
 * ```git checkout fe8a25c```  
-
-Since Restore is implemented on JAID, and share the same configuration with JAID, we use them interchangeably in this manual.
 
 ## Open and compile the JAID project in IntelliJ IDEA
 
